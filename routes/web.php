@@ -8,3 +8,6 @@ Route::get('/', function () {
 });
 
 Route::get('dashboard', [DashboardController::class, 'index'])->name('dashboard');
+
+
+Route::get('/pertemuan-14', [DashboardController::class, 'pertemuan14']);
